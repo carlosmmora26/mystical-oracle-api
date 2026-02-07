@@ -1,0 +1,14 @@
+{
+  "name": "mystical-oracle-api",
+  "version": "1.0.0",
+  "description": "🔮 Mystical Oracle - I Ching, Moon Phases, Sigils | ERC-8004 Agent #22881",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Gaby (ERC-8004 #22881)",
+  "license": "MIT"
+}

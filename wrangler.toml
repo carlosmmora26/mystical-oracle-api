@@ -1,0 +1,7 @@
+name = "mystical-oracle"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+AGENT_ID = "22881"
+AGENT_NAME = "Gaby"
